@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+mapreduce_mini.egg-info/PKG-INFO
+mapreduce_mini.egg-info/SOURCES.txt
+mapreduce_mini.egg-info/dependency_links.txt
+mapreduce_mini.egg-info/requires.txt
+mapreduce_mini.egg-info/top_level.txt
+mapreducemini/__init__.py
+mapreducemini/core.py
+tests/test_mapreducemini.py
